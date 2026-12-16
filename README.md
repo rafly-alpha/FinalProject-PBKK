@@ -11,14 +11,14 @@
 |Rafly Al Fahrezi|5025241131|PBKK-D|
 
 
-> **Live Demo Aplikasi:** [belajar.raflyal.my.id/](https://belajar.raflyal.my.id/)
+> **Live Demo Aplikasi:** [belajar.raflyal.my.id](https://belajar.raflyal.my.id/)
 
 **SKOLARA** adalah aplikasi web **Sistem Informasi Akademik (SIAKAD)** tingkat SMA/SMK berbasis **Laravel 12**, **Bootstrap 5**, dan **MySQL** yang dikembangkan untuk memenuhi tugas **Final Project Web Framework (Project Based Learning)** — Studi Kasus 1.
 
 | Informasi Proyek | Detail |
 | :--- | :--- |
 | **Nama Aplikasi** | SKOLARA — Sistem Informasi Akademik SMA/SMK |
-| **Live Demo** | [belajar.raflyal.my.id/](https://belajar.raflyal.my.id/) |
+| **Live Demo** | [belajar.raflyal.my.id](https://belajar.raflyal.my.id/) |
 | **Penyusun** | Rafly Al Fahrezi |
 | **Studi Kasus** | Studi Kasus 1 — Sistem Informasi Akademik |
 | **Framework & Stack** | Laravel 12, PHP 8.3, Bootstrap 5, Chart.js, DomPDF, MySQL |
