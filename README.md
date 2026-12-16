@@ -91,9 +91,9 @@ FP-PBKK/
 
 Seluruh dokumen perencanaan dan laporan akhir tersimpan pada folder [`04_LAPORAN/`](04_LAPORAN/):
 
-1. **Product Requirements Document (PRD)** — [`04_LAPORAN/PRD_Skolara.docx`](04_LAPORAN/PRD_Skolara.pdf)
+1. **Product Requirements Document (PRD)** — [`04_LAPORAN/PRD_Skolara.pdf`](04_LAPORAN/PRD_Skolara.pdf)
    - Memuat spesifikasi lengkap produk **SKOLARA**, matriks hak akses (RBAC), 10 kebutuhan fungsional (`FR-01` s/d `FR-10`), kebutuhan non-fungsional, rancangan 11 tabel relasional, **rencana desain antarmuka (UI/UX) beserta wireframe**, sitemap aplikasi, dan tahapan implementasi.
-2. **Laporan Final Project (Bab I–VI)** — [`04_LAPORAN/Laporan_Final_Project.docx`](04_LAPORAN/Laporan_Final_Project.pdf) *(dan versi ekspor PDF `Laporan_Final_Project.pdf`)*
+2. **Laporan Final Project (Bab I–VI)** — [`04_LAPORAN/Laporan_Final_Project.pdf`](04_LAPORAN/Laporan_Final_Project.pdf) *(dan versi ekspor PDF `Laporan_Final_Project.pdf`)*
    - **BAB I — Pendahuluan:** Latar belakang, rumusan masalah, dan tujuan proyek.
    - **BAB II — Analisis Kebutuhan & Landasan Teori:** Kebutuhan fungsional, non-fungsional, serta teori Laravel 12, Bootstrap 5, MySQL, Chart.js, dan DomPDF.
    - **BAB III — Perancangan Sistem:** Use Case Diagram, Activity Diagram, ERD 11 tabel, dan Sitemap.
